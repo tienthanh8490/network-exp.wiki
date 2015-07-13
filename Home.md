@@ -1,0 +1,10 @@
+## TODO
+- Handles popular methods like GET, POST, PUT, DELETE
+- Stick to 1.1 protocol first (use RFC 7230-7237 instead of RFC 2616), after done can upgrade to 2.0
+- Asynchronous (either single-threaded or multi-threaded)
+- Try with different languages i.e Python, C, Go, Ruby, Java, Rust, Dart, Haskell, Clojure/Common Lisp, Julia, Lua then benchmark performance between them
+
+**References**
+- http://www.jmarshall.com/easy/http/
+- https://practicingruby.com/articles/implementing-an-http-file-server
+- http://stackoverflow.com/questions/176409/build-a-simple-http-server-in-c
