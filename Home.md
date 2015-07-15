@@ -9,3 +9,6 @@
 - http://www.jmarshall.com/easy/http/
 - https://practicingruby.com/articles/implementing-an-http-file-server
 - http://stackoverflow.com/questions/176409/build-a-simple-http-server-in-c
+- http://ruslanspivak.com/lsbaws-part1/
+- http://ruslanspivak.com/lsbaws-part2/
+- http://ruslanspivak.com/lsbaws-part3/
