@@ -13,3 +13,5 @@
 - http://ruslanspivak.com/lsbaws-part2/
 - http://ruslanspivak.com/lsbaws-part3/
 - http://www.binarytides.com/python-socket-server-code-example/
+- http://www.hacksparrow.com/tcp-socket-programming-in-node-js.html
+- "Foundations of Python network programming"
