@@ -14,4 +14,5 @@
 - http://ruslanspivak.com/lsbaws-part3/
 - http://www.binarytides.com/python-socket-server-code-example/
 - http://www.hacksparrow.com/tcp-socket-programming-in-node-js.html
+- https://docs.python.org/2/howto/sockets.html#creating-a-socket
 - "Foundations of Python network programming"
