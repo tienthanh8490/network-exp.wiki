@@ -10,7 +10,7 @@
 - Port scanner
 - Pong game
 - File transfer
-- TCP/UDP
+- UDP
 
 **References**
 - http://www.jmarshall.com/easy/http/
