@@ -3,6 +3,7 @@
 - Stick to 1.1 protocol first (use RFC 7230-7237 instead of RFC 2616), after done can upgrade to 2.0
 - Asynchronous (either single-threaded or multi-threaded)
 - HTTPS
+- Tunneling
 - Try with different languages i.e Node.js, Python, C, Go, Ruby, Java, Rust, Dart, Haskell, Clojure/Common Lisp, Julia, Lua then benchmark performance between them
 
 **References**
