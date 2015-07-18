@@ -26,3 +26,4 @@
 - http://ilab.cs.byu.edu/python/
 - "Foundations of Python network programming"
 - https://github.com/weitsang/nus-cs2105-socket-programming
+- http://jvns.ca/blog/2014/08/12/what-happens-if-you-write-a-tcp-stack-in-python/
