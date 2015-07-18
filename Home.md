@@ -9,8 +9,9 @@
 ### Other projects
 - Port scanner
 - Pong game
-- File transfer
+- FTP
 - UDP
+- https://github.com/karan/Projects#networking
 
 **References**
 - http://www.jmarshall.com/easy/http/
