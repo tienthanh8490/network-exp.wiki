@@ -9,6 +9,8 @@
 ### Other projects
 - Port scanner
 - Pong game
+- File transfer
+- TCP/UDP
 
 **References**
 - http://www.jmarshall.com/easy/http/
