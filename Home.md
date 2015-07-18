@@ -4,6 +4,7 @@
 - Asynchronous (either single-threaded or multi-threaded)
 - HTTPS
 - Tunneling
+- Port scanner
 - Try with different languages i.e Node.js, Python, C, Go, Ruby, Java, Rust, Dart, Haskell, Clojure/Common Lisp, Julia, Lua then benchmark performance between them
 
 **References**
