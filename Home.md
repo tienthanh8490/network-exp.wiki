@@ -18,3 +18,4 @@
 - https://docs.python.org/2/howto/sockets.html
 - http://ilab.cs.byu.edu/python/
 - "Foundations of Python network programming"
+- https://github.com/weitsang/nus-cs2105-socket-programming
